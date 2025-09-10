@@ -1,11 +1,9 @@
-/* Reset básico */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Fontes */
 body {
   font-family: 'Roboto', sans-serif;
   background-color: #f0f4f8;
@@ -14,7 +12,6 @@ body {
   padding: 20px;
 }
 
-/* Navbar */
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -42,7 +39,6 @@ body {
   text-decoration: underline;
 }
 
-/* Hero Section */
 .hero {
   display: flex;
   gap: 40px;
@@ -93,7 +89,6 @@ body {
   background-color: #1e40af; /* blue-800 */
 }
 
-/* Features Section */
 .features {
   background-color: #e0e7ff; /* violet-100 */
   padding: 25px 30px;
@@ -115,7 +110,6 @@ body {
   color: #3730a3; /* violet-800 */
 }
 
-/* Footer */
 footer {
   text-align: center;
   padding: 15px 0;
@@ -124,7 +118,7 @@ footer {
   border-top: 1px solid #cbd5e1; /* slate-300 */
 }
 
-/* Venda page styles */
+/* Pagina de vendasss CSS */
 .product-sale {
   max-width: 900px;
   margin: 0 auto;
