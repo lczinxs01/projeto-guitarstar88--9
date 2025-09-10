@@ -1,0 +1,187 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fontes */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f0f4f8;
+  color: #1e293b; /* slate-800 */
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3b82f6; /* blue-500 */
+  padding: 15px 30px;
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+  margin-bottom: 30px;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-list a {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.hero img {
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(59, 130, 246, 0.3);
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #1e40af; /* blue-800 */
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.hero-text ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #2563eb; /* blue-600 */
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #1e40af; /* blue-800 */
+}
+
+/* Features Section */
+.features {
+  background-color: #e0e7ff; /* violet-100 */
+  padding: 25px 30px;
+  border-radius: 10px;
+  max-width: 800px;
+  margin: 0 auto 50px auto;
+}
+
+.features h3 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #4338ca; /* violet-700 */
+}
+
+.features ol {
+  list-style-position: inside;
+  font-size: 1.1rem;
+  color: #3730a3; /* violet-800 */
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+  color: #64748b; /* slate-500 */
+  border-top: 1px solid #cbd5e1; /* slate-300 */
+}
+
+/* Venda page styles */
+.product-sale {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.product-info {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+.product-info img {
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(59, 130, 246, 0.3);
+}
+
+.details {
+  flex: 1;
+}
+
+.details p {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+  padding: 10px;
+  border: 2px solid #3b82f6;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: 'Roboto', sans-serif;
+}
+
+input[type="number"] {
+  width: 80px;
+}
+
+button.btn {
+  width: fit-content;
+  cursor: pointer;
+}

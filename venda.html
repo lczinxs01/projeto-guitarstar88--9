@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Comprar Guitarra - Guitarras RockStar</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1>Guitarras RockStar</h1>
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="venda.html">Comprar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="product-sale">
+      <h2>Comprar Fender Stratocaster</h2>
+      <div class="product-info">
+        <img src="guitarra_eletrica_fender_std_stratocaster_hss_lrl_bpg_blk_4155_1_10c72ae70cb283b1328d4a24947067da.webp" alt="Guitarra Fender Stratocaster" />
+        <div class="details">
+          <p><strong>Preço:</strong> R$ 3.499,00</p>
+          <p><strong>Descrição:</strong> Guitarra elétrica Fender Stratocaster com acabamento sunburst, captadores single-coil e corpo em alder.</p>
+          <form id="purchase-form">
+            <label for="name">Nome Completo:</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="address">Endereço:</label>
+            <textarea id="address" name="address" rows="3" required></textarea>
+
+            <label for="quantity">Quantidade:</label>
+            <input type="number" id="quantity" name="quantity" min="1" value="1" required />
+
+            <button type="submit" class="btn">Finalizar Compra</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Guitarras RockStar. Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    const form = document.getElementById('purchase-form');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Compra simulada realizada com sucesso! Obrigado pela preferência.');
+      form.reset();
+    });
+  </script>
+</body>
+</html>
